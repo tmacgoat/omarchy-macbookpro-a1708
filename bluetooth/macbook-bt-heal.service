@@ -1,0 +1,11 @@
+[Unit]
+Description=Auto-heal MacBookPro14,1 Broadcom UART Bluetooth (hci_uart)
+After=bluetooth.service
+Wants=bluetooth.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/macbook-bt-heal
+
+[Install]
+WantedBy=multi-user.target
